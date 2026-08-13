@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rusty Lake Photo Styler"
+  short_description: "Rusty Lake restyling with adjustable retention"
+  default_prompt: "Use $rusty-lake-photo-styler to rebuild my photo as a Rusty Lake-inspired scene with 25% source retention; let me specify separate identity, content, composition, or environment percentages when needed."

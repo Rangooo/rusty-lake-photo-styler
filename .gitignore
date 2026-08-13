@@ -1,0 +1,6 @@
+.DS_Store
+output/
+tmp/
+*.log
+*.pyc
+__pycache__/
